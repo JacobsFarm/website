@@ -86,6 +86,12 @@
 		<path d="m12 3.8 2.5 5.1 5.6.8-4 3.9 1 5.6-5.1-2.6-5 2.6.9-5.6-4-3.9 5.6-.8L12 3.8Z" />
 	{:else if name === 'clock'}
 		<circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" />
+	{:else if name === 'flask'}
+		<path d="M9.5 3h5M10 3v6L4.8 18.2A1.9 1.9 0 0 0 6.5 21h11a1.9 1.9 0 0 0 1.7-2.8L14 9V3" /><path d="M7.2 14.5h9.6" />
+	{:else if name === 'lock'}
+		<rect x="4.5" y="10.5" width="15" height="10" rx="2" /><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3" /><path d="M12 14.5v2" />
+	{:else if name === 'tag'}
+		<path d="M3.5 12.3V4.5a1 1 0 0 1 1-1h7.8l8.2 8.2a1.4 1.4 0 0 1 0 2l-6.8 6.8a1.4 1.4 0 0 1-2 0Z" /><circle cx="8.3" cy="8.3" r="1.4" />
 	{:else if name === 'heart'}
 		<path d="M12 20s-7.5-4.5-7.5-10A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7.5 3c0 5.5-7.5 10-7.5 10Z" />
 	{:else if name === 'github'}

@@ -41,6 +41,11 @@ export const redirects = {
 	'ai-detector': '/projects/ai-detector/',
 	aidetector: '/projects/ai-detector/',
 	about: '/about-us/',
+	onderzoek: '/research/',
+	university: '/research/',
+	universiteit: '/research/',
+	students: '/research/',
+	studenten: '/research/',
 
 	// Community
 	telegram: links.telegram,
@@ -63,7 +68,8 @@ export const knownPaths = [
 	'/projects/cowcatcher/',
 	'/projects/calvingcatcher/',
 	'/projects/ai-detector/',
-	'/tutorials/'
+	'/tutorials/',
+	'/research/'
 ];
 
 /**

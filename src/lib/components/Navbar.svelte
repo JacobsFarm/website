@@ -14,6 +14,7 @@
 	const links = [
 		...projects.map((project) => ({ href: project.link, label: () => project.name.replace('-', ' ') })),
 		{ href: '/tutorials/', label: m.nav_tutorials },
+		{ href: '/research/', label: m.nav_research },
 		{ href: '/about-us/', label: m.nav_about }
 	];
 
