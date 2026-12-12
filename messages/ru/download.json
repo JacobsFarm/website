@@ -1,0 +1,12 @@
+{
+  "download_title": "Установка и загрузки",
+  "download_intro_text": "Одно приложение для обнаружения охоты и отёла: AI Detector. Скачайте его для своего компьютера, откройте, и настройка продолжится в браузере. Выберите систему ниже, чтобы открыть пошаговое руководство.",
+  "download_card_windows_title": "Windows",
+  "download_card_windows_desc": "Для ПК с Windows 10 (22H2 или новее) или Windows 11. Автоматически использует видеокарту NVIDIA, если она есть.",
+  "download_card_macos_title": "macOS",
+  "download_card_macos_desc": "Для Mac на Apple Silicon (M1 или новее) с macOS 14 или новее. Очень тихий и энергоэффективный.",
+  "download_card_linux_title": "Linux / Docker",
+  "download_card_linux_desc": "Пакет для Ubuntu, контейнер Docker для ПК с видеокартой NVIDIA или периферийный компьютер NVIDIA Jetson Orin.",
+  "download_how_title": "Скачать, открыть, готово",
+  "download_how_text": "Какую бы систему вы ни выбрали, установка всегда заканчивается одинаково: настройка открывается в браузере и проводит вас через три коротких шага — камеры, обнаружение и запуск."
+}

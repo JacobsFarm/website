@@ -29,6 +29,11 @@
 			href: 'https://www.mechaman.nl/veehouderij-techniek/artikel/20260720/koe-volgen-met-camera-zo-werkt-cowcatcher/'
 		},
 		{
+			src: 'https://cdn.brandfetch.io/melkveebedrijf.nl/theme/dark/logo.svg?c=1bxid64Mup7aczewSAYMX',
+			alt: 'Melkveebedrijf',
+			href: 'https://www.melkveebedrijf.nl/management/smart-farming/melkveehouders-bouwen-ai-tool-voor-tocht-en-afkalfdetectie-vanuit-eigen-ervaring/'
+		},
+		{
 			src: sterkeErvenLogo,
 			alt: 'Sterke Erven Melkvee',
 			href: 'https://sterke-erven.nl/artikel/631761-ai-systeem-helpt-bij-detectie-van-tochtige-koeien'

@@ -41,8 +41,11 @@
 	--line-dark: oklch(100% 0 0 / 0.12);
 
 	/* ── Typografie ── */
-	--font-heading: 'Bebas Kai', 'Bebas Neue', sans-serif;
-	--font-body: 'Roboto', sans-serif;
+	/* Bebas heeft geen Russische of Chinese tekens: Oswald vult het Russisch
+	   aan, de systeemletters van Mac/Windows het Chinees. */
+	--font-cjk: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC';
+	--font-heading: 'Bebas Kai', 'Bebas Neue', 'Oswald', var(--font-cjk), sans-serif;
+	--font-body: 'Roboto', var(--font-cjk), sans-serif;
 	--font-mono: ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Menlo, Consolas, monospace;
 
 	/* ── Vorm ── */
@@ -147,6 +150,13 @@ h2 {
 	line-height: 0.95;
 	letter-spacing: 0.01em;
 	text-transform: uppercase;
+}
+
+/* Chinese tekens hebben meer regelhoogte nodig dan Bebas. */
+:lang(zh) h1,
+:lang(zh) h2 {
+	line-height: 1.2;
+	letter-spacing: 0;
 }
 
 h3,

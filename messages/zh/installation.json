@@ -1,0 +1,11 @@
+{
+  "install_title": "安装指南",
+  "install_info_text": "摄像头和电脑的硬件安装您完全可以自己完成。软件几乎兼容所有品牌的 IP 摄像头。我们会在“硬件安装”部分详细说明一切。已经有摄像头了？那就直接下载 AI Detector 应用：设置在浏览器中完成，只需三个简短步骤。之后，“使用应用”部分会介绍每个页面和设置。",
+  "install_card_hardware_title": "1. 硬件安装",
+  "install_card_hardware_desc": "了解所需的摄像头、电脑，以及如何正确安装它们。",
+  "install_card_software_title": "2. 下载软件",
+  "install_card_software_desc": "硬件准备好了吗？下载适用于 Windows、Mac 或 Linux 的 AI Detector 应用，并按照设置步骤操作。",
+  "install_card_options_title": "3. 使用应用",
+  "install_card_options_desc": "逐页介绍：录像、摄像头、检测器、提醒和设置。",
+  "install_text": "选择您的平台："
+}

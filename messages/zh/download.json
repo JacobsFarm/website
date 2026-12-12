@@ -1,0 +1,12 @@
+{
+  "download_title": "安装与下载",
+  "download_intro_text": "一个应用即可检测发情和产犊：AI Detector。为您的电脑下载并打开它，然后在浏览器中继续设置。请在下方选择您的系统，查看分步指南。",
+  "download_card_windows_title": "Windows",
+  "download_card_windows_desc": "适用于 Windows 10（22H2 或更新版本）或 Windows 11 的电脑。如果有 NVIDIA 显卡，会自动使用。",
+  "download_card_macos_title": "macOS",
+  "download_card_macos_desc": "适用于搭载 Apple 芯片（M1 或更新）且系统为 macOS 14 或更新版本的 Mac。非常安静且节能。",
+  "download_card_linux_title": "Linux / Docker",
+  "download_card_linux_desc": "Ubuntu 安装包、适用于配备 NVIDIA 显卡电脑的 Docker 容器，或 NVIDIA Jetson Orin 边缘计算机。",
+  "download_how_title": "下载、打开、完成",
+  "download_how_text": "无论选择哪种系统，安装的最后一步都一样：设置会在浏览器中打开，引导您完成三个简短步骤——摄像头、检测和启动。"
+}

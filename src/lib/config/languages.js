@@ -12,7 +12,9 @@ export const languages = [
 	{ code: 'it', label: 'IT', name: 'Italiano', flag: '🇮🇹' },
 	{ code: 'pl', label: 'PL', name: 'Polski', flag: '🇵🇱' },
 	{ code: 'ro', label: 'RO', name: 'Română', flag: '🇷🇴' },
-	{ code: 'da', label: 'DA', name: 'Dansk', flag: '🇩🇰' }
+	{ code: 'da', label: 'DA', name: 'Dansk', flag: '🇩🇰' },
+	{ code: 'ru', label: 'RU', name: 'Русский', flag: '🇷🇺' },
+	{ code: 'zh', label: 'ZH', name: '中文', flag: '🇨🇳' }
 ];
 
 /** Alleen de taalcodes, handig om een browsertaal tegen te valideren. */
