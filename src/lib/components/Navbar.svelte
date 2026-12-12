@@ -14,6 +14,7 @@
 	const links = [
 		...projects.map((project) => ({ href: project.link, label: () => project.name.replace('-', ' ') })),
 		{ href: '/tutorials/', label: m.nav_tutorials },
+		{ href: '/dealers/', label: m.nav_dealers },
 		{ href: '/research/', label: m.nav_research },
 		{ href: '/about-us/', label: m.nav_about }
 	];
@@ -163,7 +164,8 @@
 	.links a {
 		position: relative;
 		display: block;
-		padding: 0.55rem 0.85rem;
+		padding: 0.55rem 0.65rem;
+		white-space: nowrap;
 		border-radius: var(--radius-pill);
 		color: var(--text-muted);
 		font-size: 0.93rem;
@@ -316,7 +318,7 @@
 		padding-top: 2rem;
 	}
 
-	@media (min-width: 1080px) {
+	@media (min-width: 1280px) {
 		.links,
 		.desktop-only {
 			display: flex;

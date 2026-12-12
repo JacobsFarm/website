@@ -47,6 +47,7 @@
 						{#each projects as project (project.id)}
 							<li><a href="{base}{project.link}">{project.name.replace('-', ' ')}</a></li>
 						{/each}
+						<li><a href="{base}/dealers/">{m.nav_dealers()}</a></li>
 						<li><a href="{base}/research/">{m.nav_research()}</a></li>
 						<li><a href="{base}/about-us/">{m.nav_about()}</a></li>
 					</ul>

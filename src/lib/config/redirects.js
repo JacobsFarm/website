@@ -41,6 +41,7 @@ export const redirects = {
 	'ai-detector': '/projects/ai-detector/',
 	aidetector: '/projects/ai-detector/',
 	about: '/about-us/',
+	dealer: '/dealers/',
 	onderzoek: '/research/',
 	university: '/research/',
 	universiteit: '/research/',
@@ -69,7 +70,8 @@ export const knownPaths = [
 	'/projects/calvingcatcher/',
 	'/projects/ai-detector/',
 	'/tutorials/',
-	'/research/'
+	'/research/',
+	'/dealers/'
 ];
 
 /**
