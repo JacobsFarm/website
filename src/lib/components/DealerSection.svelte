@@ -3,8 +3,6 @@
 	import { reveal } from '$lib/actions/reveal.js';
 	import { base } from '$app/paths';
 	import { links } from '$lib/config/links.js';
-	import Seo from '$lib/components/Seo.svelte';
-	import PageHeader from '$lib/components/PageHeader.svelte';
 	import Icon from '$lib/components/Icon.svelte';
 
 	const mailto = `mailto:${links.email}?subject=${encodeURIComponent('Dealer – CowCatcher AI')}`;
@@ -32,35 +30,40 @@
 	];
 </script>
 
-<Seo title={m.dealers_seo()} description={m.dealers_lead()} />
+<div id="dealers" class="dealers">
+	<div class="container">
+		<div class="dealer-head" use:reveal>
+			<div class="dealer-intro">
+				<span class="eyebrow">{m.dealers_eyebrow()}</span>
+				<h2 class="h-section">{m.dealers_title()}</h2>
+				<p class="lead">{m.dealers_lead()}</p>
+				<div class="btn-row">
+					<a href={mailto} class="btn btn--solid btn--lg">
+						<Icon name="mail" size={18} />
+						{m.dealers_btn_mail()}
+						<span class="btn__icon"><Icon name="arrow-right" /></span>
+					</a>
+					<a href={links.telegram} target="_blank" rel="noopener noreferrer" class="btn btn--ghost btn--lg">
+						<Icon name="telegram" size={18} />
+						{m.dealers_btn_telegram()}
+					</a>
+				</div>
+			</div>
 
-<PageHeader eyebrow={m.dealers_eyebrow()} title={m.dealers_title()} lead={m.dealers_lead()}>
-	{#snippet actions()}
-		<a href={mailto} class="btn btn--solid btn--lg">
-			<Icon name="mail" size={18} />
-			{m.dealers_btn_mail()}
-			<span class="btn__icon"><Icon name="arrow-right" /></span>
-		</a>
-		<a href={links.telegram} target="_blank" rel="noopener noreferrer" class="btn btn--ghost btn--lg">
-			<Icon name="telegram" size={18} />
-			{m.dealers_btn_telegram()}
-		</a>
-	{/snippet}
-
-	{#snippet aside()}
-		<div class="card">
-			<h2 class="card-title">{m.dealers_card_title()}</h2>
-			<ul class="list">
-				{#each summary as item}
-					<li class:no={!item.allowed}>
-						<span class="mark"><Icon name={item.allowed ? 'check' : 'lock'} size={15} stroke={2} /></span>
-						<span>{item.label()}</span>
-					</li>
-				{/each}
-			</ul>
+			<div class="card">
+				<h3 class="card-title">{m.dealers_card_title()}</h3>
+				<ul class="list">
+					{#each summary as item}
+						<li class:no={!item.allowed}>
+							<span class="mark"><Icon name={item.allowed ? 'check' : 'lock'} size={15} stroke={2} /></span>
+							<span>{item.label()}</span>
+						</li>
+					{/each}
+				</ul>
+			</div>
 		</div>
-	{/snippet}
-</PageHeader>
+	</div>
+</div>
 
 <!-- Waarom er dealers zijn -->
 <section class="section intro">
@@ -230,8 +233,26 @@
 		color: var(--on-dark-muted);
 	}
 
+	.dealers {
+		padding-top: var(--section-y);
+		border-top: 1px solid var(--line);
+		scroll-margin-top: 5rem;
+	}
+
+	.dealer-head {
+		display: grid;
+		gap: 2.5rem;
+		align-items: center;
+	}
+
+	.dealer-intro {
+		display: grid;
+		gap: 1.1rem;
+		justify-items: start;
+	}
+
 	.intro {
-		padding-top: 1rem;
+		padding-top: var(--section-y);
 		padding-bottom: 0;
 	}
 
@@ -358,6 +379,11 @@
 	}
 
 	@media (min-width: 1000px) {
+		.dealer-head {
+			grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+			gap: 4rem;
+		}
+
 		.intro-grid {
 			grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
 			gap: 4rem;
